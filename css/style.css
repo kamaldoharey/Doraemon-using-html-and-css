@@ -24,27 +24,28 @@ body {
   border-radius: 100px;
   height: 200px;
   margin: auto;
+  position: relative;
   width: 200px;
 }
 
 .face-left-eye {
   background-color: white;
   border-radius: 20px;
-  float: left;
   height: 40px;
-  margin-left: 40px;
-  margin-top: 50px;
+  left: 40px;
+  position: absolute;
+  top: 50px;
   width: 40px;
 }
 
 .face-right-eye {
-  float: right;
-  width: 40px;
-  height: 40px;
-  border-radius: 20px;
   background-color: white;
-  margin-top: 50px;
-  margin-right: 40px;
+  border-radius: 20px;
+  height: 40px;
+  position: absolute;
+  right: 40px;
+  top: 50px;
+  width: 40px;
 }
 
 .doraemon-nose {
@@ -132,17 +133,17 @@ body {
   border-radius: 25px 25px 0px 0px;
   height: 250px;
   margin: auto;
+  position: relative;
   width: 250px;
 }
 
 .hand-left {
   background-color: #068bcb;
   border-radius: 20px;
-  float: left;
   height: 150px;
   left: -15px;
-  margin-top: 10px;
-  position: relative;
+  position: absolute;
+  top: 10px;
   width: 50px;
   box-shadow: 0.1em 0.6em tan;
 }
@@ -161,9 +162,8 @@ body {
 .hand-right {
   background-color: #068bcb;
   border-radius: 15px;
-  float: right;
   height: 50px;
-  position: relative;
+  position: absolute;
   right: -140px;
   top: 10px;
   width: 150px;
@@ -180,20 +180,20 @@ body {
 }
 
 .body-bottom {
+  display: flex;
+  justify-content: space-between;
   margin: auto;
   width: 250px;
 }
 
 .leg-left {
   background-color: #068bcb;
-  float: left;
   height: 100px;
   width: 120px;
 }
 
 .leg-right {
   background-color: #068bcb;
-  float: right;
   height: 100px;
   width: 120px;
 }
@@ -210,7 +210,6 @@ body {
 .foot-right {
   background-color: white;
   border-radius: 25px;
-  float: right;
   height: 50px;
   position: relative;
   top: 80px;
